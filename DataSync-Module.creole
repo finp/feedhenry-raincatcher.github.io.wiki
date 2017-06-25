@@ -1,0 +1,20 @@
+== Purpose
+To provide synchronization of data between Cloud and Client Apps.
+
+== Runs on:
+* Client App (Cordova, Ionic)
+* Cloud App (Node.js)
+
+== Initialization
+
+To initialize sync:
+
+. 
+. 
+
+== Parameters
+
+
+
+== See Also
+* sync reference documentation?
