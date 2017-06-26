@@ -8,18 +8,18 @@ Guides - created from topics to satisfy requirements for 'documentation'
 * [[Getting Started]]
 
 User Stories - created from topics to satisfy typical user requirements
-* [[Creating a WFM Project]]
-* [[Running the WFM Demo Project]]
+* [[Creating a RainCatcher Project]]
+* [[Running the RainCatcher Demo Project]]
 
 Topics - doc modules, used to populate user stories and guides
-* [[WFM Architecture]]
+* [[RainCatcher Architecture]]
 * [[Upgrading Tech Preview Apps]]
 * [[WFM Module]]
 * [[Logger Module]]
 * [[DataStore Module]]
 * [[DataSync Modules]]
-* [[DataSync Client Module]]
-* [[DataSync Cloud Module]]
-
+** [[DataSync Client Module]]
+** [[DataSync Cloud Module]]
+Community Support
 * [[WebApi Module]]
 
