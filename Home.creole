@@ -17,6 +17,9 @@ Topics - doc modules, used to populate user stories and guides
 * [[WFM Module]]
 * [[Logger Module]]
 * [[DataStore Module]]
-* [[DataSync Module]]
+* [[DataSync Modules]]
+* [[DataSync Client Module]]
+* [[DataSync Cloud Module]]
+
 * [[WebApi Module]]
 
