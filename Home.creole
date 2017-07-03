@@ -10,6 +10,7 @@ Guides - created from topics to satisfy requirements for 'documentation'
 User Stories - created from topics to satisfy typical user requirements
 * [[Creating a RainCatcher Project]]
 * [[Running the RainCatcher Demo Project]]
+* [[Configuring the offline token for RHSSO/Keycloak]]
 
 Topics - doc modules, used to populate user stories and guides
 * [[RainCatcher Architecture]]
@@ -20,7 +21,9 @@ Topics - doc modules, used to populate user stories and guides
 * [[DataSync Modules]]
 ** [[DataSync Client Module]]
 ** [[DataSync Cloud Module]]
+* [[RHSSO/Keycloak Module]]
 * [[Security Module]]
+
 Community Support
 * [[WebApi Module]]
 
