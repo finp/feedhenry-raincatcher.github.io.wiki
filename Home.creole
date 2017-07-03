@@ -20,6 +20,7 @@ Topics - doc modules, used to populate user stories and guides
 * [[DataSync Modules]]
 ** [[DataSync Client Module]]
 ** [[DataSync Cloud Module]]
+* [[Security Module]]
 Community Support
 * [[WebApi Module]]
 
