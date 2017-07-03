@@ -10,8 +10,10 @@ Guides - created from topics to satisfy requirements for 'documentation'
 User Stories - created from topics to satisfy typical user requirements
 * [[Creating a RainCatcher Project]]
 * [[Running the RainCatcher Demo Project]]
-* [[Configuring the offline token for RHSSO/Keycloak]]
-* [[Configuring the roles for RHSSO/Keycloak APIs]]
+* [[Configuring the offline token for RHSSO/Keycloak PRD-100.1]]
+* [[Configuring the roles for RHSSO/Keycloak APIs PRD-100.2]]
+* [[Integrate Security Module PRD-100.3]]
+* [[Implementing Hashing and Data Encryption PRD-100.3]]
 
 Topics - doc modules, used to populate user stories and guides
 * [[RainCatcher Architecture]]
@@ -22,10 +24,14 @@ Topics - doc modules, used to populate user stories and guides
 * [[DataSync Modules]]
 ** [[DataSync Client Module]]
 ** [[DataSync Cloud Module]]
-* [[RHSSO/Keycloak Module]]
-** [[Offline token]]
-** [[Role based configuration for APIs]]
-* [[Security Module]]
+* [[RHSSO/Keycloak Module PRD-100]]
+** [[Offline token PRD-100.1]]
+** [[Role based configuration for APIs PRD-100.2]]
+** [[RHSSO/Keycloak API PRD-100.2]]
+* [[Security Module PRD-100.3]]
+** [[Hashing PRD-100.3]]
+** [[Data Encryption PRD-100.3]]
+** [[Security Module APIs PRD-100.3]]
 
 Community Support
 * [[WebApi Module]]
