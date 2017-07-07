@@ -20,6 +20,7 @@ User Stories - created from topics to satisfy typical user requirements
 * [[(PRD-104/PRD-104.1) WFM Developer Guide (Vision is to create this by using existing topics)]]
 * [[(PRD-104.2) Understanding all WFM Modules]]
 * [[(PRD-105) Creating a RainCatcher Project]]
+* [[(PRD-106) List of Videos]]
 
 Topics - doc modules, used to populate user stories and guides
 * [[Upgrading Tech Preview Apps]]
@@ -55,9 +56,9 @@ Topics - doc modules, used to populate user stories and guides
 ** [[WFM Functional Workflow]]
 * [[(PRD-104.2) Primary function and API link, for all Modules ]]
 * [[(PRD-105) Creating a RainCatcher Project]]
-** [[3.x/ 4.x Installation WFM]]
-** [[3.x/ 4.x Configuring WFM]]
-** [[3.x/ 4.x Troubleshooting WFM]]
+** [[3.x/4.x Installation WFM]]
+** [[3.x/4.x Configuring WFM]]
+** [[3.x/4.x Troubleshooting WFM]]
 
 Community Support
 * [[WebApi Module]]
