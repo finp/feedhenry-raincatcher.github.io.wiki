@@ -25,7 +25,8 @@ User Stories - created from topics to satisfy typical user requirements
 * [[(PRD-108) Running Unit Tests]]
 * [[(PRD-109) Running Performance Tests]]
 * [[(PRD-110) Running Functional Tests]]
-
+* [[(PRD-111) Logging Policy]]
+* [[(PRD-112) Logging for all WFM Modules]]
 
 Topics - doc modules, used to populate user stories and guides
 * [[Upgrading Tech Preview Apps]]
@@ -77,6 +78,14 @@ Topics - doc modules, used to populate user stories and guides
 ** [[Execute Performance Tests]]
 * [[(PRD-110) Running Functional Tests]]
 ** [[Continuous Integration executing Functional Tests]]
+* [[(PRD-111/PRD-112) Logging Policy]]
+** [[Define the format of the logs (INFO, DEBUG, WARN, ERROR)]]
+** [[Data to log at the first point of entry into a module]]
+** [[What should and should not be logged]]
+** [[Identify in the log if an error is from within the component or not]]
+** [[How to log across distributed systems]]
+
+differentiate whether an Error is from inside a component or from outside and log accordingly what format the log statement should be in what log levels are supported, e.g INFO, DEBUG, WARN, ERROR
 
 Community Support
 * [[WebApi Module]]
