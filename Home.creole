@@ -18,6 +18,7 @@ User Stories - created from topics to satisfy typical user requirements
 * [[(PRD-100.5) Following the Development Pattern to use Productized Modules]]
 * [[(PRD-102) Getting Started with a Hello World Example]]
 * [[(PRD-103) WFM Technical Architecture and Functional Workflow]]
+* [[(PRD-104) WFM Developer Guide (Vision is to create this by using existing topics)]]
 
 Topics - doc modules, used to populate user stories and guides
 * [[Upgrading Tech Preview Apps]]
@@ -37,9 +38,9 @@ Topics - doc modules, used to populate user stories and guides
 ** [[Security Module APIs]]
 * [[(PRD-100.4) Demo]]
 ** [[Auth module (wfm_auth_demo)]]
-* [[(PRD-100.5) Development Pattern]]
+* [[(PRD-100.5 & PRD-104) Development Pattern]]
 ** [[Development Pattern Steps]]
-* [[(PRD-102) Hello World Example]]
+* [[(PRD-102 & PRD-104) Hello World Example]]
 ** [[Installing a single module locally]]
 ** [[Providing custom handlers]]
 ** [[Registering listeners]]
@@ -48,7 +49,7 @@ Topics - doc modules, used to populate user stories and guides
 ** [[Registering listeners]]
 ** [[Integrating data storage in the Client App]]
 ** [[Integrating data storage in the Cloud App]]
-* [[(PRD-103) WFM Technical Architecture and Functional Workflow]]]
+* [[(PRD-103 & PRD-104) WFM Technical Architecture and Functional Workflow]]]
 ** [[WFM Architecture]]
 ** [[WFM Functional Workflow]]
 
