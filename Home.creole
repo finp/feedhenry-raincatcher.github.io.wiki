@@ -28,7 +28,7 @@ User Stories - created from topics to satisfy typical user requirements
 * [[(PRD-111) Logging Policy]]
 * [[(PRD-112) Logging for all WFM Modules]]
 * [[(PRD-113) List of all WFM 1.0 modules and links to all required productized images]]
-
+* [[(PRD-114) List of all opensource WFM 1.0 modules]]
 
 Topics - doc modules, used to populate user stories and guides
 * [[Upgrading Tech Preview Apps]]
