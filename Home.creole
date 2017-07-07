@@ -84,6 +84,3 @@ Topics - doc modules, used to populate user stories and guides
 ** [[Links to all required productized images]]
 * [[(PRD-114) List of all opensource WFM 1.0 modules]]
 ** [[List of all opensource WFM 1.0  modules]]
-
-Community Support
-* [[WebApi Module]]
