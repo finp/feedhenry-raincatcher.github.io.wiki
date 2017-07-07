@@ -21,7 +21,11 @@ User Stories - created from topics to satisfy typical user requirements
 * [[(PRD-104.2) Understanding all WFM Modules]]
 * [[(PRD-105) Creating a RainCatcher Project]]
 * [[(PRD-106) List of Videos]]
-* [[(PRD-107) WFM Security Policy]]
+* [[(PRD-115) WFM Security Policy]]
+* [[(PRD-108) Running Unit Tests]]
+* [[(PRD-109) Running Performance Tests]]
+* [[(PRD-110) Running Functional Tests]]
+
 
 Topics - doc modules, used to populate user stories and guides
 * [[Upgrading Tech Preview Apps]]
@@ -67,6 +71,12 @@ Topics - doc modules, used to populate user stories and guides
 ** [[3.x/4.x Data state: in Transit; on Disk; on Device]]
 ** [[3.x/4.x Authentication]]
 ** [[3.x/4.x Keycloak Security]]
+* [[(PRD-108) Running Unit Tests]]
+** [[Execute Unit Tests]]
+* [[(PRD-109) Running Performance Tests]]
+** [[Execute Performance Tests]]
+* [[(PRD-110) Running Functional Tests]]
+** [[Continuous Integration executing Functional Tests]]
 
 Community Support
 * [[WebApi Module]]
