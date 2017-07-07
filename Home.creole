@@ -31,13 +31,6 @@ User Stories - created from topics to satisfy typical user requirements
 * [[(PRD-114) List of all opensource WFM 1.0 modules]]
 
 Topics - doc modules, used to populate user stories and guides
-* [[Upgrading Tech Preview Apps]]
-* [[WFM Module]]
-* [[Logger Module]]
-* [[DataStore Module]]
-* [[DataSync Modules]]
-** [[DataSync Client Module]]
-** [[DataSync Cloud Module]]
 * [[(PRD-100) RHSSO/Keycloak Module(wfm_auth_keycloak)]]
 ** [[Offline token]]
 ** [[Role based configuration for APIs]]
