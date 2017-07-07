@@ -7,7 +7,6 @@ Guides - created from topics to satisfy requirements for 'documentation'
 * [[Getting Started]]
 
 User Stories - created from topics to satisfy typical user requirements
-* [[Creating a RainCatcher Project]]
 * [[(PRD-100.1) Configuring the offline token for RHSSO/Keycloak(wfm_auth_keycloak)]]
 * [[(PRD-100.2) Configuring the roles for RHSSO/Keycloak APIs]]
 * [[(PRD-100.3) Integrate Security Module]]
@@ -20,6 +19,7 @@ User Stories - created from topics to satisfy typical user requirements
 * [[(PRD-103) WFM Technical Architecture and Functional Workflow]]
 * [[(PRD-104/PRD-104.1) WFM Developer Guide (Vision is to create this by using existing topics)]]
 * [[(PRD-104.2) Understanding all WFM Modules]]
+* [[(PRD-105) Creating a RainCatcher Project]]
 
 Topics - doc modules, used to populate user stories and guides
 * [[Upgrading Tech Preview Apps]]
@@ -49,11 +49,15 @@ Topics - doc modules, used to populate user stories and guides
 ** [[Using sync]]
 ** [[Registering listeners]]
 ** [[Integrating data storage in the Client App]]
-** [[Integrating data storage in the Cloud App]]this gu
+** [[Integrating data storage in the Cloud App]]
 * [[(PRD-103/PRD-104/PRD-104.1) WFM Technical Architecture and Functional Workflow]]
 ** [[WFM Architecture]]
 ** [[WFM Functional Workflow]]
 * [[(PRD-104.2) Primary function and API link, for all Modules ]]
+* [[(PRD-105) Creating a RainCatcher Project]]
+** [[Installation WFM]]
+** [[Configuring WFM]]
+** [[Troubleshooting WFM]]
 
 Community Support
 * [[WebApi Module]]
