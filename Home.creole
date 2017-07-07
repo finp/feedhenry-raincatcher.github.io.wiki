@@ -15,6 +15,7 @@ User Stories - created from topics to satisfy typical user requirements
 * [[(PRD-100.3) Implementing Hashing and Data Encryption]]
 * [[(PRD-100.4) Working with the Demo 3.x/4.x]]
 * [[(PRD-100.4) Removing the Demo for a Production Scenario]]
+* [[(PRD-100.5) Following the Development Pattern to use Productized Modules]]
 
 Topics - doc modules, used to populate user stories and guides
 * [[RainCatcher Architecture]]
@@ -35,6 +36,8 @@ Topics - doc modules, used to populate user stories and guides
 ** [[(PRD-100.3) Security Module APIs]]
 * [[(PRD-100.4) Demo]]
 ** [[(PRD-100.4) Auth module (wfm_auth_demo)]]
+* [[(PRD-100.5) Development Pattern]]
+** [[(PRD-100.5) Development Pattern Steps]]
 
 Community Support
 * [[WebApi Module]]
