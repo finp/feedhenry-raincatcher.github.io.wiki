@@ -1,6 +1,5 @@
 A scratchpad to outline RC docs:
 
-
 Guides - created from topics to satisfy requirements for 'documentation'
 * [[Configuration]]
 * [[Security]]
@@ -10,10 +9,12 @@ Guides - created from topics to satisfy requirements for 'documentation'
 User Stories - created from topics to satisfy typical user requirements
 * [[Creating a RainCatcher Project]]
 * [[Running the RainCatcher Demo Project]]
-* [[Configuring the offline token for RHSSO/Keycloak PRD-100.1]]
-* [[Configuring the roles for RHSSO/Keycloak APIs PRD-100.2]]
-* [[Integrate Security Module PRD-100.3]]
-* [[Implementing Hashing and Data Encryption PRD-100.3]]
+* [[(PRD-100.1) Configuring the offline token for RHSSO/Keycloak(wfm_auth_keycloak)]]
+* [[(PRD-100.2) Configuring the roles for RHSSO/Keycloak APIs]]
+* [[(PRD-100.3) Integrate Security Module]]
+* [[(PRD-100.3) Implementing Hashing and Data Encryption]]
+* [[(PRD-100.4) Working with the Demo 3.x/4.x]]
+* [[(PRD-100.4) Removing the Demo for a Production Scenario]]
 
 Topics - doc modules, used to populate user stories and guides
 * [[RainCatcher Architecture]]
@@ -24,14 +25,16 @@ Topics - doc modules, used to populate user stories and guides
 * [[DataSync Modules]]
 ** [[DataSync Client Module]]
 ** [[DataSync Cloud Module]]
-* [[RHSSO/Keycloak Module PRD-100]]
-** [[Offline token PRD-100.1]]
-** [[Role based configuration for APIs PRD-100.2]]
-** [[RHSSO/Keycloak API PRD-100.2]]
-* [[Security Module PRD-100.3]]
-** [[Hashing PRD-100.3]]
-** [[Data Encryption PRD-100.3]]
-** [[Security Module APIs PRD-100.3]]
+* [[(PRD-100) RHSSO/Keycloak Module(wfm_auth_keycloak)]]
+** [[(PRD-100.1) Offline token]]
+** [[(PRD-100.2) Role based configuration for APIs]]
+** [[(PRD-100.2) RHSSO/Keycloak API]]
+* [[(PRD-100.3) Security Module]]
+** [[(PRD-100.3) Hashing]]
+** [[(PRD-100.3) Data Encryption]]
+** [[(PRD-100.3) Security Module APIs]]
+* [[(PRD-100.4) Demo]]
+** [[(PRD-100.4) Auth module (wfm_auth_demo)]]
 
 Community Support
 * [[WebApi Module]]
