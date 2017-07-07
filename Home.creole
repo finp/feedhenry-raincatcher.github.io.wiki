@@ -8,7 +8,7 @@ Guides - created from topics to satisfy requirements for 'documentation'
 * [[Glossary]]
 
 User Stories - created from topics to satisfy typical user requirements
-* [[(PRD-100.1) Configuring the offline token for RHSSO/Keycloak(wfm_auth_keycloak)]]
+* (PRD-100.1) [[Configuring the offline token for RHSSO/Keycloak(wfm_auth_keycloak)]]
 * [[(PRD-100.2) Configuring the roles for RHSSO/Keycloak APIs]]
 * [[(PRD-100.3) Integrate Security Module]]
 * [[(PRD-100.3) Implementing Hashing and Data Encryption]]
