@@ -55,9 +55,9 @@ Topics - doc modules, used to populate user stories and guides
 ** [[WFM Functional Workflow]]
 * [[(PRD-104.2) Primary function and API link, for all Modules ]]
 * [[(PRD-105) Creating a RainCatcher Project]]
-** [[Installation WFM]]
-** [[Configuring WFM]]
-** [[Troubleshooting WFM]]
+** [[3.x/ 4.x Installation WFM]]
+** [[3.x/ 4.x Configuring WFM]]
+** [[3.x/ 4.x Troubleshooting WFM]]
 
 Community Support
 * [[WebApi Module]]
