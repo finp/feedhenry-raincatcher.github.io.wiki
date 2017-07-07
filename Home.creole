@@ -5,6 +5,7 @@ Guides - created from topics to satisfy requirements for 'documentation'
 * [[Security]]
 * [[Migration]]
 * [[Getting Started]]
+* [[Glossary]]
 
 User Stories - created from topics to satisfy typical user requirements
 * [[(PRD-100.1) Configuring the offline token for RHSSO/Keycloak(wfm_auth_keycloak)]]
