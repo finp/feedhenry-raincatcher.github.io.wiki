@@ -16,6 +16,7 @@ User Stories - created from topics to satisfy typical user requirements
 * (PRD-100.4) [[Working with the Demo 3.x/4.x]]
 * (PRD-100.4) [[Removing the Demo for a Production Scenario]]
 * (PRD-100.5) [[Following the Development Pattern to use Productized Modules]]
+* (PRD-101) [[Reference documentation for all modules that are supported as part of WFM 1.0]]
 * (PRD-102) [[Getting Started with a Hello World Example]]
 * (PRD-103) [[WFM Technical Architecture and Functional Workflow]]
 * (PRD-104/PRD-104.1) [[WFM Developer Guide (Vision is to create this by using existing topics)]]
@@ -44,6 +45,17 @@ Topics - doc modules, used to populate user stories and guides
 ** [[Auth module (wfm_auth_demo)]]
 * (PRD-100.5/PRD-104) Development Pattern
 ** [[Development Pattern Steps]]
+
+* (PRD-101) Reference documentation for all modules that are supported as part of WFM 1.0
+** [[wfm-sync]]
+** [[wfm-workflow]]
+** [[wfm-workorder]]
+** [[wfm-result]]
+** [[wfm-user]] (without auth)
+** [[wfm-mongoose-store]]
+** [[wfm-auth-keycloak]]
+** [[wfm-auth-demo]]
+
 * (PRD-102/PRD-104) Hello World Example
 ** [[Installing a single module locally]]
 ** [[Providing custom handlers]]
