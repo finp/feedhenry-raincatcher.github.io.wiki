@@ -9,7 +9,7 @@ Guides - based on [[agreed structure with Eng|https://docs.google.com/document/d
 * [[Testing a WFM Project]]
 * [[Deploying a WFM Project]]
 * [[Troubleshooting a WFM Project]]
-* [[WFM Reference]]
+* [[Referencing WFM Modules]]
 
 User Stories - created from topics to satisfy typical user requirements
 * (PRD-100.1) [[Configuring the offline token for RHSSO/Keycloak(wfm_auth_keycloak)]]
