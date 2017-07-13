@@ -1,11 +1,15 @@
 A scratchpad to outline RC docs:
 
-Guides - created from topics to satisfy requirements for 'documentation'
-* [[Configuration]]
-* [[Security]]
-* [[Migration]]
+Guides - based on [[https://docs.google.com/document/d/1y5v7PRbpkqTjjTSTa51aGbEEB4kSa9dV6j2-Zj4l07U/edit|agreed structure with Eng]]
+* [[WFM Introduction]]
+* [[Preparing Infrastructure for a WFM Project]]
 * [[Getting Started]]
-* [[Glossary]]
+* [[Designing a WFM Project]]
+* [[Programming a WFM Project]]
+* [[Testing a WFM Project]]
+* [[Deploying a WFM Project]]
+* [[Troubleshooting a WFM Project]]
+* [[WFM Reference]]
 
 User Stories - created from topics to satisfy typical user requirements
 * (PRD-100.1) [[Configuring the offline token for RHSSO/Keycloak(wfm_auth_keycloak)]]
