@@ -1,7 +1,7 @@
 A scratchpad to outline RC docs:
 
 Guides - based on [[agreed structure with Eng|https://docs.google.com/document/d/1y5v7PRbpkqTjjTSTa51aGbEEB4kSa9dV6j2-Zj4l07U/edit]]
-* [[WFM Introduction]]
+* [[Introducing WFM]]
 * [[Preparing Infrastructure for a WFM Project]]
 * [[Getting Started]]
 * [[Designing a WFM Project]]
