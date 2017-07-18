@@ -1,2 +1,15 @@
 
-WFM is a set of modules to allow you develop workforce management applications for ..
+WFM is a framework to allow you develop workforce management applications for ..
+
+* describe features
+* what does it do for me (as a developer)
+
+RainCatcher consist of set of node.js modules written in TypeScript language that are packaged and distributed as RainCatcher provides a set of reusable components that can simplify mobile, web and cloud application development. Solution allows developers to write secure, offline ready websites and mobile applications. RainCatcher provides Workforce Managment oriented framework for Workforce Management applications.
+
+Solution consist of two fully independent frameworks: 
+
+* Workflow Managment Framework 
+
+* Rapid Application Development Framework
+
+As extension to frameworks above RainCatcher provides set of example module implementations as part of demo applications.
